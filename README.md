@@ -8,6 +8,8 @@
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-active-0f766e.svg)](https://registry.modelcontextprotocol.io/v0/servers/io.github.inchTodd%2Fsurinch-db-guard-mcp)
 [![inchTodd/surinch-db-guard-mcp MCP server](https://glama.ai/mcp/servers/inchTodd/surinch-db-guard-mcp/badges/score.svg)](https://glama.ai/mcp/servers/inchTodd/surinch-db-guard-mcp)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-inchtodd-surinch-db-guard-mcp-3c1bf716/badge.svg)](https://www.tensorblock.co/mcp/servers/github-inchtodd-surinch-db-guard-mcp-3c1bf716)
+
 `@surinch/db-guard-mcp` gives AI coding agents (Cursor, Claude Desktop, Windsurf, Antigravity, DSH) and CI pipelines a **deterministic, zero-hallucination database safety boundary**. Everything runs locally in Node.js with zero external network calls, zero database write privileges, and cryptographically reproducible `surinch.receipt.h1` SHA-256 audit receipts.
 
 ---
